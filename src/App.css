@@ -90,3 +90,54 @@ footer {
 .panel p {
   overflow-wrap: anywhere;
 }
+
+.swap-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.protocol {
+  background: #302253;
+  color: #c4b5fd;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.swap-box {
+  background: #090e1a;
+  border: 1px solid #29344b;
+  border-radius: 14px;
+  padding: 20px;
+  margin-top: 16px;
+}
+
+.swap-box label {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.swap-box h2 {
+  color: #c4b5fd;
+  margin-top: 15px;
+}
+
+.swap-arrow {
+  text-align: center;
+  font-size: 28px;
+  color: #a78bfa;
+  padding-top: 12px;
+}
+
+.swap-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.test-notice {
+  font-size: 12px;
+  color: #94a3b8;
+}
