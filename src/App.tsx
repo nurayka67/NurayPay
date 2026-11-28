@@ -1,3 +1,4 @@
+import Dashboard from './Dashboard'
 import Swap from './Swap'
 import Payment from './Payment'
 import { useState } from 'react'
@@ -98,9 +99,10 @@ function App() {
         </a>
       </section>
 
+      <Dashboard />
       <Payment />
       <Swap />
-      <footer>NurayPay • IT Startup • Week 9 • Koshan Nuray</footer>
+      <footer>NurayPay • IT Startup • Week 10 • Koshan Nuray</footer>
     </main>
   )
 }

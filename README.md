@@ -55,3 +55,20 @@ nUSD is an educational token with no real monetary value.
 
 The project includes a compatibility patch for
 Raydium SDK 0.2.87-alpha.
+
+## Week 10 — RPC, API and Blockchain Dashboard
+
+- Solana Devnet RPC integration
+- Connected wallet address detection
+- SOL, NURAY and nUSD balance monitoring
+- Recent transaction history
+- Transaction status, fees, slots and timestamps
+- Manual blockchain data refresh
+- Solana Explorer links
+- RPC error handling
+
+Test results:
+- SOL: 0.238991
+- NURAY: 83
+- nUSD: 4.951564
+- 8 successful transactions displayed
