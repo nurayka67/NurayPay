@@ -92,3 +92,16 @@ Transaction results:
 - Fee: 0.00008 SOL
 - Compute units: 17850
 - Slot: 527485758
+
+## Week 12 — Security Lab
+
+Results:
+- Devnet security tests: 5/5 passed.
+- Localnet security tests: 3/3 passed.
+- Authority validation verified.
+- Protected balance preserved.
+- Authorized operation successful.
+- Dashboard regression check passed.
+
+Educational Localnet environment only.
+No real assets were affected.

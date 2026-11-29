@@ -104,7 +104,7 @@ function App() {
       <Payment />
       <CpiPayment />
       <Swap />
-      <footer>NurayPay • IT Startup • Week 11 • Koshan Nuray</footer>
+      <footer>NurayPay • IT Startup • Week 12 • Koshan Nuray</footer>
     </main>
   )
 }
