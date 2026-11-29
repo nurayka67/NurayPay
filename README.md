@@ -105,3 +105,33 @@ Results:
 
 Educational Localnet environment only.
 No real assets were affected.
+
+## Week 13 — RWA & Stablecoin Payments
+
+Product: NurayPay Cross-border Payment.
+
+Use case:
+Educational international payments using
+a USD-denominated test token on Solana.
+
+Features:
+- Phantom wallet integration
+- nUSD balance monitoring
+- Recipient and amount validation
+- Network fee estimation
+- Token account creation cost estimation
+- SPL Token TransferChecked
+- Transaction confirmation and Explorer links
+
+Test results:
+- Payment amount: 1 nUSD
+- Sender balance before: 4.951564 nUSD
+- Sender balance after: 3.951564 nUSD
+- Recipient balance after: 801 nUSD
+- Estimated fee: 0.000005 SOL
+- Actual fee: 0.00008 SOL
+- Compute units: 4842
+- Status: Success / Finalized
+
+nUSD is an educational Devnet token.
+It is not backed by real US dollars.

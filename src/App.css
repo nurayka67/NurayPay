@@ -264,3 +264,36 @@ footer {
   border-radius: 8px;
   background: rgba(139, 92, 246, 0.1);
 }
+
+/* Week 13 — Stablecoin Payment */
+
+.stable-balance {
+  margin: 20px 0;
+  padding: 22px;
+  border: 1px solid #433878;
+  border-radius: 14px;
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.stable-balance h2 {
+  color: #a78bfa;
+  font-size: 30px;
+}
+
+.stable-details {
+  margin: 16px 0;
+  padding: 20px;
+  border: 1px solid #273449;
+  border-radius: 12px;
+  background: #0b101c;
+}
+
+.stable-details p {
+  color: #a9bbd0;
+}
+
+.stable-note {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 20px;
+}
