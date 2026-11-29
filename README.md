@@ -135,3 +135,44 @@ Test results:
 
 nUSD is an educational Devnet token.
 It is not backed by real US dollars.
+
+## Week 14 — Capstone Build
+
+Project: NurayPay
+Developer: Koshan Nuray
+Network: Solana Devnet
+
+NurayPay is a unified educational Web3 finance platform.
+
+Final product modules:
+- Overview and public wallet lookup
+- Blockchain Dashboard
+- NURAY token payments
+- Raydium CLMM DeFi Swap
+- Cross-border nUSD payments
+- Anchor CPI payments
+- Security and validation
+- Product information and architecture
+
+Technology stack:
+React, TypeScript, Vite, Rust, Anchor,
+Phantom, Solana RPC, SPL Token, Token-2022.
+
+Development results:
+- Successful token transfers
+- Successful Raydium swap
+- Successful CPI integration
+- Successful nUSD payment
+- Devnet security tests: 5/5
+- Localnet security tests: 3/3
+- Integrated navigation and responsive layout
+
+Run locally:
+npm install
+npm run dev
+
+Production build:
+npm run build
+
+Educational project. Devnet only.
+Test tokens have no real monetary value.
