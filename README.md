@@ -72,3 +72,23 @@ Test results:
 - NURAY: 83
 - nUSD: 4.951564
 - 8 successful transactions displayed
+
+## Week 11 — Cross-Program Invocation (CPI)
+
+- Custom Solana program built with Rust and Anchor 0.31.1
+- CPI integration with Token-2022 Program
+- TransferChecked instruction
+- Signer, mint, amount and balance validation
+- PaymentCompleted event
+- Phantom wallet integration
+- Successful Devnet deployment
+- Finalized CPI payment of 1 NURAY
+
+Program ID:
+C7RKaFNdy4uzXjiPtbz73PNzaYMpQhDU5TsG2jyWkxU
+
+Transaction results:
+- Status: Success / Finalized
+- Fee: 0.00008 SOL
+- Compute units: 17850
+- Slot: 527485758

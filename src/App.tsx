@@ -1,3 +1,4 @@
+import CpiPayment from './CpiPayment'
 import Dashboard from './Dashboard'
 import Swap from './Swap'
 import Payment from './Payment'
@@ -101,8 +102,9 @@ function App() {
 
       <Dashboard />
       <Payment />
+      <CpiPayment />
       <Swap />
-      <footer>NurayPay • IT Startup • Week 10 • Koshan Nuray</footer>
+      <footer>NurayPay • IT Startup • Week 11 • Koshan Nuray</footer>
     </main>
   )
 }

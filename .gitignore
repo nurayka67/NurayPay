@@ -31,3 +31,8 @@ dist/
 *-keypair.json
 id.json
 receiver.json
+
+# Anchor build artifacts and private keys
+contracts/**/target/
+contracts/**/Cargo.lock.backup
+contracts/**/node_modules/
